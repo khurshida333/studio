@@ -75,3 +75,13 @@ export const userProgress: ProgressStats = {
     streak: 14,
     accuracy: 92,
 };
+
+export const weeklyProgress = [
+  { day: "Mon", words: 5 },
+  { day: "Tue", words: 7 },
+  { day: "Wed", words: 6 },
+  { day: "Thu", words: 8 },
+  { day: "Fri", words: 7 },
+  { day: "Sat", words: 9 },
+  { day: "Sun", words: 8 },
+];
